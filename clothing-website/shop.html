@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - StyleHub</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">StyleHub</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="cart.html" class="cart-icon">
+                    Cart <span class="cart-count">0</span>
+                </a></li>
+            </ul>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Shop Section -->
+    <section class="container">
+        <div class="section-title">
+            <h2>Our Collection</h2>
+            <p>Browse our complete range of premium fashion</p>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">All Products</button>
+            <button class="filter-btn" data-category="men">Men</button>
+            <button class="filter-btn" data-category="women">Women</button>
+            <button class="filter-btn" data-category="accessories">Accessories</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="shop-products">
+            <!-- Product 1 -->
+            <div class="product-card" data-id="1" data-category="men">
+                <div class="product-image">👔</div>
+                <div class="product-info">
+                    <div class="product-category">Men</div>
+                    <h3 class="product-name">Classic Denim Jacket</h3>
+                    <div class="product-price">$89.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(1)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card" data-id="2" data-category="women">
+                <div class="product-image">👗</div>
+                <div class="product-info">
+                    <div class="product-category">Women</div>
+                    <h3 class="product-name">Summer Floral Dress</h3>
+                    <div class="product-price">$79.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(2)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card" data-id="3" data-category="accessories">
+                <div class="product-image">👟</div>
+                <div class="product-info">
+                    <div class="product-category">Accessories</div>
+                    <h3 class="product-name">Premium Sneakers</h3>
+                    <div class="product-price">$129.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(3)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card" data-id="4" data-category="men">
+                <div class="product-image">👕</div>
+                <div class="product-info">
+                    <div class="product-category">Men</div>
+                    <h3 class="product-name">Cotton T-Shirt</h3>
+                    <div class="product-price">$29.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(4)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card" data-id="5" data-category="women">
+                <div class="product-image">👚</div>
+                <div class="product-info">
+                    <div class="product-category">Women</div>
+                    <h3 class="product-name">Elegant Blouse</h3>
+                    <div class="product-price">$59.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(5)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card" data-id="6" data-category="accessories">
+                <div class="product-image">👜</div>
+                <div class="product-info">
+                    <div class="product-category">Accessories</div>
+                    <h3 class="product-name">Leather Handbag</h3>
+                    <div class="product-price">$149.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(6)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card" data-id="7" data-category="men">
+                <div class="product-image">👖</div>
+                <div class="product-info">
+                    <div class="product-category">Men</div>
+                    <h3 class="product-name">Slim Fit Jeans</h3>
+                    <div class="product-price">$69.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(7)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="product-card" data-id="8" data-category="women">
+                <div class="product-image">👠</div>
+                <div class="product-info">
+                    <div class="product-category">Women</div>
+                    <h3 class="product-name">High Heel Shoes</h3>
+                    <div class="product-price">$99.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(8)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 9 -->
+            <div class="product-card" data-id="9" data-category="accessories">
+                <div class="product-image">⌚</div>
+                <div class="product-info">
+                    <div class="product-category">Accessories</div>
+                    <h3 class="product-name">Classic Watch</h3>
+                    <div class="product-price">$199.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(9)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 10 -->
+            <div class="product-card" data-id="10" data-category="men">
+                <div class="product-image">🧥</div>
+                <div class="product-info">
+                    <div class="product-category">Men</div>
+                    <h3 class="product-name">Winter Coat</h3>
+                    <div class="product-price">$159.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(10)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 11 -->
+            <div class="product-card" data-id="11" data-category="women">
+                <div class="product-image">👘</div>
+                <div class="product-info">
+                    <div class="product-category">Women</div>
+                    <h3 class="product-name">Silk Kimono</h3>
+                    <div class="product-price">$119.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(11)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 12 -->
+            <div class="product-card" data-id="12" data-category="accessories">
+                <div class="product-image">🕶️</div>
+                <div class="product-info">
+                    <div class="product-category">Accessories</div>
+                    <h3 class="product-name">Designer Sunglasses</h3>
+                    <div class="product-price">$89.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(12)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About StyleHub</h3>
+                <p>Your destination for premium fashion and timeless style. We curate the best pieces to help you express yourself.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Track Order</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Pinterest</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 StyleHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

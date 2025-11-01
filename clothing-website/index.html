@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleHub - Modern Fashion Store</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">StyleHub</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="cart.html" class="cart-icon">
+                    Cart <span class="cart-count">0</span>
+                </a></li>
+            </ul>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Discover Your Style</h1>
+        <p>Explore our curated collection of premium fashion for every occasion</p>
+        <a href="shop.html" class="btn">Shop Now</a>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="container">
+        <div class="section-title">
+            <h2>Featured Collection</h2>
+            <p>Handpicked items just for you</p>
+        </div>
+        
+        <div class="product-grid" id="featured-products">
+            <!-- Product 1 -->
+            <div class="product-card" data-id="1">
+                <div class="product-image">👔</div>
+                <div class="product-info">
+                    <div class="product-category">Men</div>
+                    <h3 class="product-name">Classic Denim Jacket</h3>
+                    <div class="product-price">$89.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(1)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card" data-id="2">
+                <div class="product-image">👗</div>
+                <div class="product-info">
+                    <div class="product-category">Women</div>
+                    <h3 class="product-name">Summer Floral Dress</h3>
+                    <div class="product-price">$79.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(2)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card" data-id="3">
+                <div class="product-image">👟</div>
+                <div class="product-info">
+                    <div class="product-category">Accessories</div>
+                    <h3 class="product-name">Premium Sneakers</h3>
+                    <div class="product-price">$129.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(3)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card" data-id="4">
+                <div class="product-image">👕</div>
+                <div class="product-info">
+                    <div class="product-category">Men</div>
+                    <h3 class="product-name">Cotton T-Shirt</h3>
+                    <div class="product-price">$29.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(4)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card" data-id="5">
+                <div class="product-image">👚</div>
+                <div class="product-info">
+                    <div class="product-category">Women</div>
+                    <h3 class="product-name">Elegant Blouse</h3>
+                    <div class="product-price">$59.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(5)">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card" data-id="6">
+                <div class="product-image">👜</div>
+                <div class="product-info">
+                    <div class="product-category">Accessories</div>
+                    <h3 class="product-name">Leather Handbag</h3>
+                    <div class="product-price">$149.99</div>
+                    <button class="add-to-cart-btn" onclick="addToCart(6)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="container">
+        <div class="section-title">
+            <h2>Shop by Category</h2>
+            <p>Find exactly what you're looking for</p>
+        </div>
+        
+        <div class="product-grid">
+            <div class="product-card" onclick="window.location.href='shop.html?category=men'">
+                <div class="product-image">🧥</div>
+                <div class="product-info">
+                    <h3 class="product-name">Men's Collection</h3>
+                    <p>Explore our men's fashion range</p>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="window.location.href='shop.html?category=women'">
+                <div class="product-image">👗</div>
+                <div class="product-info">
+                    <h3 class="product-name">Women's Collection</h3>
+                    <p>Discover elegant women's wear</p>
+                </div>
+            </div>
+
+            <div class="product-card" onclick="window.location.href='shop.html?category=accessories'">
+                <div class="product-image">👓</div>
+                <div class="product-info">
+                    <h3 class="product-name">Accessories</h3>
+                    <p>Complete your look</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About StyleHub</h3>
+                <p>Your destination for premium fashion and timeless style. We curate the best pieces to help you express yourself.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Track Order</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">Pinterest</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 StyleHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
